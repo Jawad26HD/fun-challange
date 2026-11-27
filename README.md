@@ -1,4 +1,4 @@
-I’m checking the repository structure and any existing setup files before writing the README.I found a small Expo/React Native app rather than just an empty challenge repository. I’m reading the app structure and configuration now so the README matches what is actually implementable.I’m tracing the app structure and integration setup so the README documents the real features, commands, and configuration rather than only repeating the title.## What this is
+
 
 **Student Hub** is an Expo/React Native student planner for organizing academic schedules, courses, degree progress, reminders, and university account information. It supports English and Arabic, mobile and web layouts, demo/live modes, and optional Microsoft Outlook synchronization.
 
