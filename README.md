@@ -131,4 +131,4 @@ Live Outlook and Supabase services can remain unconfigured while the app is used
 
 ## Project status
 
-This is an experimental student-planner prototype developed for Yarmouk Challenge, Fun-Day, and Alibaba Day. The repository currently has no license declared.
+This is an experimental student-planner prototype developed for Yarmouk Challenge, Fun-Day, and Alibaba Day.
